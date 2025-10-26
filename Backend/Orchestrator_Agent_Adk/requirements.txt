@@ -1,0 +1,8 @@
+a2a-sdk
+uvicorn
+python-dotenv
+google-adk[database]
+yfinance
+psutil
+google-generativeai
+
